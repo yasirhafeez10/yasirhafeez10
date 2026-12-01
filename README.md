@@ -64,15 +64,21 @@ I am a developing data professional, not a senior professional — this profile 
 <img src="https://cdn.simpleicons.org/pandas/150458" height="52" alt="Pandas"/>
 <img src="https://cdn.simpleicons.org/numpy/013243" height="52" alt="NumPy"/>
 
+<img src="https://img.shields.io/badge/-38bdf8?style=flat" width="420" height="3" alt=""/>
+
 **🗄️ Databases**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" height="52" alt="MySQL PostgreSQL SQLite"/>
 
+<img src="https://img.shields.io/badge/-34d399?style=flat" width="420" height="3" alt=""/>
+
 **📊 BI & Visualization**
 
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" height="52" alt="Power BI"/>
-<img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="52" alt="Microsoft Excel"/>
-<img src="https://cdn.simpleicons.org/tableau/E97627" height="52" alt="Tableau"/>
+<img src="tech-icons/powerbi.svg" height="52" alt="Power BI"/>
+<img src="tech-icons/excel.svg" height="52" alt="Microsoft Excel"/>
+<img src="tech-icons/tableau.svg" height="52" alt="Tableau"/>
+
+<img src="https://img.shields.io/badge/-facc15?style=flat" width="420" height="3" alt=""/>
 
 **🛠️ Tools**
 
