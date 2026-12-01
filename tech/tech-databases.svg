@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Databases">
+  <rect x="3" y="3" width="594" height="274" rx="16" fill="#0d1117" stroke="#34d399" stroke-width="4"/>
+  <text x="300" y="60" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff" text-anchor="middle">Databases</text>
+  <text x="300" y="120" font-family="Arial, sans-serif" font-size="21" fill="#e6edf3" text-anchor="middle"><tspan x="300" dy="0">SQL · MySQL</tspan><tspan x="300" dy="30">basic SQL knowledge</tspan></text>
+</svg>

@@ -44,36 +44,9 @@ I am a developing data professional, not a senior professional — this profile 
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
-
-<img src="https://raw.githubusercontent.com/yasirhafeez10/Portfolio/main/assets/project-powerbi.webp" width="100%" alt="Data Cleaning project image"/>
-
-### Data Cleaning
-![done](https://img.shields.io/badge/status-completed-22c55e?style=flat-square)
-
-Cleaned datasets by removing duplicates, checking missing values, and correcting data types.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-<img src="https://raw.githubusercontent.com/yasirhafeez10/Portfolio/main/assets/project-rfm.webp" width="100%" alt="RFM Analysis project image"/>
-
-### RFM Analysis
-![done](https://img.shields.io/badge/status-completed-22c55e?style=flat-square)
-
-Grouped customers by Recency, Frequency, and Monetary value to understand purchasing behavior.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-<img src="https://raw.githubusercontent.com/yasirhafeez10/Portfolio/main/assets/project-calculator.webp" width="100%" alt="Smart Calculator project image"/>
-
-### Smart Calculator
-![done](https://img.shields.io/badge/status-completed-22c55e?style=flat-square)
-
-Built a Python desktop calculator with a graphical interface and a safe, custom parser.
-
-</td>
+<td width="33%" valign="top" align="center"><img src="cards/card-data-cleaning.svg" width="100%" alt="Data Cleaning — completed"/></td>
+<td width="33%" valign="top" align="center"><img src="cards/card-rfm.svg" width="100%" alt="RFM Analysis — completed"/></td>
+<td width="33%" valign="top" align="center"><img src="cards/card-calculator.svg" width="100%" alt="Smart Calculator — completed"/></td>
 </tr>
 </table>
 
@@ -85,54 +58,12 @@ Built a Python desktop calculator with a graphical interface and a safe, custom 
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
-
-### 💻 Programming & Data Analysis
-<p>
-  <img src="https://skillicons.dev/icons?i=py&perline=4" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas — developing"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy — developing"/>
-</p>
-
-*Python, Pandas, and NumPy — developing skills, not claimed as mastery.*
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql&perline=4" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-</p>
-
-*SQL and MySQL — basic SQL knowledge.*
-
-</td>
+<td width="50%" align="center"><img src="tech/tech-programming.svg" width="100%" alt="Programming and Data Analysis: Python, Pandas, NumPy — developing"/></td>
+<td width="50%" align="center"><img src="tech/tech-databases.svg" width="100%" alt="Databases: SQL, MySQL — basic"/></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
-
-### 📊 Business Intelligence & Visualization
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI — learning"/>
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Power Query — practicing"/>
-</p>
-
-*Power BI — currently learning. Power Query — practicing data cleaning and transformation.*
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 🛠️ Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=4" alt="Git, GitHub, VS Code"/>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-</p>
-
-*Git, GitHub, VS Code, Google Colab and Kaggle for daily work.*
-
-</td>
+<td width="50%" align="center"><img src="tech/tech-bi.svg" width="100%" alt="Business Intelligence: Power BI learning, Power Query practicing"/></td>
+<td width="50%" align="center"><img src="tech/tech-tools.svg" width="100%" alt="Tools: Git, GitHub, VS Code, Colab, Kaggle"/></td>
 </tr>
 </table>
 
@@ -206,35 +137,9 @@ My next development goals, in order. These are future goals, not completed work,
 
 ## 🏆 Community, Leadership & Hackathons
 
-<table>
-<tr>
-<td width="60">🎓</td>
-<td>
+<img src="hack/hack-25.svg" width="100%" alt="OpenHack'25 — 2025, Participant"/>
 
-### OpenHack'25 — 2025
-**Participant**
-
-Participated in OpenHack'25 in 2025, engaging with technology, innovation, and collaborative problem-solving.
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="60">👥</td>
-<td>
-
-### OpenHack'26 — September 2026
-**Team Lead — MUET SZAB Campus, Khairpur**
-
-Participated again in OpenHack'26 in September 2026, this time as Team Lead. This shows progression from participating in 2025 to taking on coordination, teamwork, and collaborative problem-solving responsibilities in 2026.
-
-No team win or team achievement is claimed.
-
-</td>
-</tr>
-</table>
+<img src="hack/hack-26.svg" width="100%" alt="OpenHack'26 — September 2026, Team Lead"/>
 
 <div align="center">
 
