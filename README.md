@@ -15,6 +15,8 @@
 
 <br/><br/>
 
+<img src="avatar-guide.svg" width="520" alt="Follow or visit my account"/>
+
 <a href="https://github.com/yasirhafeez10"><img src="badges/badge-gh-follow.svg" height="52" alt="GitHub Follow"/></a>
 <a href="https://www.linkedin.com/in/yasir-hafeez-6170b72b2/"><img src="badges/badge-li-connect.svg" height="52" alt="LinkedIn Connect"/></a>
 <a href="https://www.kaggle.com/yasirhafeez"><img src="badges/badge-kg-profile.svg" height="52" alt="Kaggle Profile"/></a>
