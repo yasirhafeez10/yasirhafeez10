@@ -58,25 +58,13 @@ I am a developing data professional, not a senior professional — this profile 
 
 <div align="center">
 
-<table>
-<tr><th>💻 Programming</th></tr>
-<tr><td align="center"><img src="https://skillicons.dev/icons?i=python,html,css,js" height="52" alt="Python HTML CSS JavaScript"/> <img src="https://cdn.simpleicons.org/pandas/150458" height="52" alt="Pandas"/> <img src="https://cdn.simpleicons.org/numpy/013243" height="52" alt="NumPy"/></td></tr>
-</table>
+<img src="portions/portion-programming.svg" width="760" alt="Programming: Python, HTML, CSS, JavaScript, Pandas, NumPy"/>
 
-<table>
-<tr><th>🗄️ Databases</th></tr>
-<tr><td align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" height="52" alt="MySQL PostgreSQL SQLite"/></td></tr>
-</table>
+<img src="portions/portion-databases.svg" width="760" alt="Databases: MySQL, PostgreSQL, SQLite"/>
 
-<table>
-<tr><th>📊 BI & Visualization</th></tr>
-<tr><td align="center"><img src="tech-icons/powerbi.svg" height="52" alt="Power BI"/> <img src="tech-icons/excel.svg" height="52" alt="Microsoft Excel"/> <img src="tech-icons/tableau.svg" height="52" alt="Tableau"/></td></tr>
-</table>
+<img src="portions/portion-bi.svg" width="760" alt="BI and Visualization: Power BI, Excel, Tableau"/>
 
-<table>
-<tr><th>🛠️ Tools</th></tr>
-<tr><td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode" height="52" alt="Git GitHub VS Code"/> <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="52" alt="Google Colab"/> <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="52" alt="Kaggle"/></td></tr>
-</table>
+<img src="portions/portion-tools.svg" width="760" alt="Tools: Git, GitHub, VS Code, Colab, Kaggle"/>
 
 </div>
 
