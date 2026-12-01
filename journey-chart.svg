@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Yasir data journey chart">
+  <defs>
+    <linearGradient id="jc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/><stop offset="1" stop-color="#0f2a33"/>
+    </linearGradient>
+    <linearGradient id="jc-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="0.35" stop-color="#34d399"/>
+      <stop offset="0.65" stop-color="#facc15"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="300" rx="20" fill="url(#jc-bg)"/>
+  <rect x="4" y="4" width="892" height="292" rx="18" fill="none" stroke="url(#jc-border)" stroke-width="5"/>
+  <text x="450" y="48" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#e2e8f0" text-anchor="middle">My Data Journey — Growing Step by Step</text>
+  <line x1="90" y1="240" x2="810" y2="240" stroke="#334155" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="120" y="150" width="80" height="90" rx="10" fill="#38bdf8"><animate attributeName="height" values="90;110;90" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="150;130;150" dur="3s" repeatCount="indefinite"/></rect>
+    <text x="160" y="265" fill="#e2e8f0">Python</text>
+    <rect x="250" y="170" width="80" height="70" rx="10" fill="#22d3ee"><animate attributeName="height" values="70;95;70" dur="3.4s" repeatCount="indefinite"/><animate attributeName="y" values="170;145;170" dur="3.4s" repeatCount="indefinite"/></rect>
+    <text x="290" y="265" fill="#e2e8f0">SQL</text>
+    <rect x="380" y="185" width="80" height="55" rx="10" fill="#34d399"><animate attributeName="height" values="55;85;55" dur="3.8s" repeatCount="indefinite"/><animate attributeName="y" values="185;155;185" dur="3.8s" repeatCount="indefinite"/></rect>
+    <text x="420" y="265" fill="#e2e8f0">Power BI</text>
+    <rect x="510" y="120" width="80" height="120" rx="10" fill="#facc15"><animate attributeName="height" values="120;140;120" dur="4.2s" repeatCount="indefinite"/><animate attributeName="y" values="120;100;120" dur="4.2s" repeatCount="indefinite"/></rect>
+    <text x="550" y="265" fill="#e2e8f0">Projects</text>
+    <rect x="640" y="100" width="80" height="140" rx="10" fill="#f472b6"><animate attributeName="height" values="140;160;140" dur="4.6s" repeatCount="indefinite"/><animate attributeName="y" values="100;80;100" dur="4.6s" repeatCount="indefinite"/></rect>
+    <text x="680" y="265" fill="#e2e8f0">Analyst</text>
+  </g>
+  <text x="450" y="292" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">Learning in progress — honest skills, real projects</text>
+</svg>

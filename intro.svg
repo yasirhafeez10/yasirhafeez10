@@ -5,10 +5,13 @@
       <stop offset="0.55" stop-color="#0b1226"/>
       <stop offset="1" stop-color="#0f2a33"/>
     </linearGradient>
-    <linearGradient id="yasir-border" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="yasir-border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.5" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#34d399"/>
+      <stop offset="0.2" stop-color="#22d3ee"/>
+      <stop offset="0.4" stop-color="#34d399"/>
+      <stop offset="0.6" stop-color="#facc15"/>
+      <stop offset="0.8" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
     <linearGradient id="yasir-name" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="380" y2="0" spreadMethod="reflect">
       <stop offset="0" stop-color="#38bdf8"/>
@@ -36,13 +39,13 @@
     <rect width="1200" height="420" fill="url(#yasir-grid)"/>
     <circle cx="200" cy="90" r="220" fill="url(#yasir-orb-a)"><animate attributeName="cx" values="200;330;200" dur="9s" repeatCount="indefinite"/></circle>
     <circle cx="1000" cy="320" r="240" fill="url(#yasir-orb-b)"><animate attributeName="cy" values="320;200;320" dur="11s" repeatCount="indefinite"/></circle>
-    <rect x="2" y="2" width="1196" height="416" rx="20" fill="none" stroke="url(#yasir-border)" stroke-width="2" stroke-opacity="0.7"/>
+    <rect x="5" y="5" width="1190" height="410" rx="20" fill="none" stroke="url(#yasir-border)" stroke-width="8" stroke-linecap="round" stroke-dasharray="800 2400" filter="url(#yasir-glow)"><animate attributeName="stroke-dashoffset" from="3200" to="0" dur="6s" repeatCount="indefinite"/></rect>
     <text x="60" y="70" font-family="monospace" font-size="20" fill="#38bdf8">// hello, world</text>
     <text x="58" y="135" font-family="Arial, sans-serif" font-size="62" font-weight="800" fill="url(#yasir-name)" filter="url(#yasir-glow)">Yasir Hafeez</text>
     <text x="60" y="175" font-family="Arial, sans-serif" font-size="24" fill="#e2e8f0">Software Engineering Student · MUET</text>
     <text x="60" y="205" font-family="Arial, sans-serif" font-size="22" fill="#38bdf8">Aspiring Data Analyst</text>
-    <text x="240" y="205" font-family="Arial, sans-serif" font-size="22" fill="#94a3b8">|</text>
-    <text x="260" y="205" font-family="Arial, sans-serif" font-size="22" fill="#34d399">Python · SQL · Power BI</text>
+    <text x="300" y="205" font-family="Arial, sans-serif" font-size="22" fill="#94a3b8">|</text>
+    <text x="320" y="205" font-family="Arial, sans-serif" font-size="22" fill="#34d399">Python · SQL · Power BI</text>
     <rect x="60" y="260" width="480" height="130" rx="14" fill="#0a0f1e" stroke="#1e293b" stroke-width="1"/>
     <circle cx="80" cy="280" r="5" fill="#f87171"/><circle cx="100" cy="280" r="5" fill="#facc15"/><circle cx="120" cy="280" r="5" fill="#34d399"/>
     <g clip-path="url(#yasir-t1)"><text x="84" y="310" font-family="monospace" font-size="19" fill="#e2e8f0"><tspan fill="#34d399">$ </tspan>whoami yasir-hafeez</text></g>

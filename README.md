@@ -46,7 +46,7 @@ I am a developing data professional, not a senior professional — this profile 
 <tr>
 <td width="33%" valign="top" align="center">
 
-<img src="https://skillicons.dev/icons?i=py" height="56"/>
+<img src="https://raw.githubusercontent.com/yasirhafeez10/Portfolio/main/assets/project-powerbi.webp" width="100%" alt="Data Cleaning project image"/>
 
 ### Data Cleaning
 ![done](https://img.shields.io/badge/status-completed-22c55e?style=flat-square)
@@ -56,7 +56,7 @@ Cleaned datasets by removing duplicates, checking missing values, and correcting
 </td>
 <td width="33%" valign="top" align="center">
 
-<img src="https://skillicons.dev/icons?i=py" height="56"/>
+<img src="https://raw.githubusercontent.com/yasirhafeez10/Portfolio/main/assets/project-rfm.webp" width="100%" alt="RFM Analysis project image"/>
 
 ### RFM Analysis
 ![done](https://img.shields.io/badge/status-completed-22c55e?style=flat-square)
@@ -66,7 +66,7 @@ Grouped customers by Recency, Frequency, and Monetary value to understand purcha
 </td>
 <td width="33%" valign="top" align="center">
 
-<img src="https://skillicons.dev/icons?i=py" height="56"/>
+<img src="https://raw.githubusercontent.com/yasirhafeez10/Portfolio/main/assets/project-calculator.webp" width="100%" alt="Smart Calculator project image"/>
 
 ### Smart Calculator
 ![done](https://img.shields.io/badge/status-completed-22c55e?style=flat-square)
@@ -81,6 +81,12 @@ Built a Python desktop calculator with a graphical interface and a safe, custom 
 
 ## 🧰 Tech Stack
 
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
 ### 💻 Programming & Data Analysis
 <p>
   <img src="https://skillicons.dev/icons?i=py&perline=4" alt="Python"/>
@@ -90,6 +96,9 @@ Built a Python desktop calculator with a graphical interface and a safe, custom 
 
 *Python, Pandas, and NumPy — developing skills, not claimed as mastery.*
 
+</td>
+<td width="50%" valign="top" align="center">
+
 ### 🗄️ Databases
 <p>
   <img src="https://skillicons.dev/icons?i=mysql&perline=4" alt="MySQL"/>
@@ -97,6 +106,11 @@ Built a Python desktop calculator with a graphical interface and a safe, custom 
 </p>
 
 *SQL and MySQL — basic SQL knowledge.*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
 ### 📊 Business Intelligence & Visualization
 <p>
@@ -106,12 +120,23 @@ Built a Python desktop calculator with a graphical interface and a safe, custom 
 
 *Power BI — currently learning. Power Query — practicing data cleaning and transformation.*
 
+</td>
+<td width="50%" valign="top" align="center">
+
 ### 🛠️ Tools & Platforms
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=4" alt="Git, GitHub, VS Code"/>
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
   <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
 </p>
+
+*Git, GitHub, VS Code, Google Colab and Kaggle for daily work.*
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
@@ -193,6 +218,9 @@ Participated in OpenHack'25 in 2025, engaging with technology, innovation, and c
 
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="60">👥</td>
 <td>
@@ -207,6 +235,12 @@ No team win or team achievement is claimed.
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<img src="journey-chart.svg" alt="My Data Journey chart" width="100%"/>
+
+</div>
 
 ---
 
