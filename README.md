@@ -54,24 +54,33 @@ I am a developing data professional, not a senior professional — this profile 
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Tools & Technologies
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" align="center"><img src="tech/tech-programming.svg" width="100%" alt="Programming and Data Analysis: Python, Pandas, NumPy — developing"/></td>
-<td width="50%" align="center"><img src="tech/tech-databases.svg" width="100%" alt="Databases: SQL, MySQL — basic"/></td>
-</tr>
-<tr>
-<td width="50%" align="center"><img src="tech/tech-bi.svg" width="100%" alt="Business Intelligence: Power BI learning, Power Query practicing"/></td>
-<td width="50%" align="center"><img src="tech/tech-tools.svg" width="100%" alt="Tools: Git, GitHub, VS Code, Colab, Kaggle"/></td>
-</tr>
-</table>
+**💻 Programming**
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js" height="52" alt="Python HTML CSS JavaScript"/>
+<img src="https://cdn.simpleicons.org/pandas/150458" height="52" alt="Pandas"/>
+<img src="https://cdn.simpleicons.org/numpy/013243" height="52" alt="NumPy"/>
+
+**🗄️ Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" height="52" alt="MySQL PostgreSQL SQLite"/>
+
+**📊 BI & Visualization**
+
+<img src="https://cdn.simpleicons.org/powerbi/F2C811" height="52" alt="Power BI"/>
+<img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="52" alt="Microsoft Excel"/>
+<img src="https://cdn.simpleicons.org/tableau/E97627" height="52" alt="Tableau"/>
+
+**🛠️ Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" height="52" alt="Git GitHub VS Code"/>
+<img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="52" alt="Google Colab"/>
+<img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="52" alt="Kaggle"/>
 
 </div>
-
----
 
 ## 🚀 Featured Projects
 
