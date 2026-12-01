@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 84" width="380" height="84" role="img" aria-label="Kaggle Profile">
+  <rect x="4" y="4" width="372" height="76" rx="18" fill="#20BEFF" stroke="#2e1065" stroke-width="4"/>
+  <g><text x="42" y="58" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#ffffff" text-anchor="middle">K</text></g>
+  <text x="78" y="54" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">Kaggle</text>
+  <path d="M 176 46 Q 192 32 208 46" fill="none" stroke="#FFDE00" stroke-width="4" stroke-linecap="round"/><polygon points="208,46 198,43 204,54" fill="#FFDE00"/>
+  <text x="220" y="54" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">Profile</text>
+</svg>

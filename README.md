@@ -10,15 +10,15 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=yasirhafeez10&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile views"/>
-<img src="https://img.shields.io/badge/MUET-Software%20Engineering-6366f1?style=for-the-badge" alt="MUET Software Engineering"/>
-<img src="https://img.shields.io/badge/Path-Aspiring%20Data%20Analyst-22c55e?style=for-the-badge" alt="Aspiring Data Analyst"/>
+<img src="badges/info-muet.svg" height="34" alt="MUET Software Engineering"/>
+<img src="badges/info-path.svg" height="34" alt="Aspiring Data Analyst"/>
 
 <br/><br/>
 
-<a href="https://github.com/yasirhafeez10"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/yasir-hafeez-6170b72b2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.kaggle.com/yasirhafeez"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-<a href="mailto:yasirhafeez010@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/yasirhafeez10"><img src="badges/badge-gh-follow.svg" height="52" alt="GitHub Follow"/></a>
+<a href="https://www.linkedin.com/in/yasir-hafeez-6170b72b2/"><img src="badges/badge-li-connect.svg" height="52" alt="LinkedIn Connect"/></a>
+<a href="https://www.kaggle.com/yasirhafeez"><img src="badges/badge-kg-profile.svg" height="52" alt="Kaggle Profile"/></a>
+<a href="mailto:yasirhafeez010@gmail.com"><img src="badges/badge-email-contact.svg" height="52" alt="Email Contact"/></a>
 
 </div>
 

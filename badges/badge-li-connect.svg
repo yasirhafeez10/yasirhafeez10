@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 84" width="420" height="84" role="img" aria-label="LinkedIn Connect">
+  <rect x="4" y="4" width="412" height="76" rx="18" fill="#0A66C2" stroke="#ffffff" stroke-width="4"/>
+  <g><rect x="22" y="22" width="40" height="40" rx="8" fill="#ffffff"/><text x="42" y="54" font-family="Arial, sans-serif" font-size="26" font-weight="900" fill="#0A66C2" text-anchor="middle">in</text></g>
+  <text x="78" y="54" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">LinkedIn</text>
+  <path d="M 206 46 Q 222 32 238 46" fill="none" stroke="#FFDE00" stroke-width="4" stroke-linecap="round"/><polygon points="238,46 228,43 234,54" fill="#FFDE00"/>
+  <text x="250" y="54" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">Connect</text>
+</svg>
