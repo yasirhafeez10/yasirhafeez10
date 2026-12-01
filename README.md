@@ -178,9 +178,9 @@ Google Data Analytics Professional Certificate — Google | Coursera, as listed 
 
 <br/>
 
-<a href="https://github.com/yasirhafeez10"><img src="https://img.shields.io/badge/GitHub-yasirhafeez10-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/yasir-hafeez-6170b72b2/"><img src="https://img.shields.io/badge/LinkedIn-Yasir%20Hafeez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.kaggle.com/yasirhafeez"><img src="https://img.shields.io/badge/Kaggle-yasirhafeez-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+<a href="https://github.com/yasirhafeez10"><img src="badges/badge-github.svg" height="52" alt="GitHub · yasirhafeez10"/></a>
+<a href="https://www.linkedin.com/in/yasir-hafeez-6170b72b2/"><img src="badges/badge-linkedin.svg" height="52" alt="LinkedIn · Yasir Hafeez"/></a>
+<a href="https://www.kaggle.com/yasirhafeez"><img src="badges/badge-kaggle.svg" height="52" alt="Kaggle · yasirhafeez"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:0ea5e9,100:0f172a&height=120&section=footer" width="100%" alt="footer"/>
 
