@@ -58,33 +58,25 @@ I am a developing data professional, not a senior professional — this profile 
 
 <div align="center">
 
-**💻 Programming**
+<table>
+<tr><th>💻 Programming</th></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=python,html,css,js" height="52" alt="Python HTML CSS JavaScript"/> <img src="https://cdn.simpleicons.org/pandas/150458" height="52" alt="Pandas"/> <img src="https://cdn.simpleicons.org/numpy/013243" height="52" alt="NumPy"/></td></tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js" height="52" alt="Python HTML CSS JavaScript"/>
-<img src="https://cdn.simpleicons.org/pandas/150458" height="52" alt="Pandas"/>
-<img src="https://cdn.simpleicons.org/numpy/013243" height="52" alt="NumPy"/>
+<table>
+<tr><th>🗄️ Databases</th></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" height="52" alt="MySQL PostgreSQL SQLite"/></td></tr>
+</table>
 
-<img src="https://img.shields.io/badge/-38bdf8?style=flat" width="420" height="3" alt=""/>
+<table>
+<tr><th>📊 BI & Visualization</th></tr>
+<tr><td align="center"><img src="tech-icons/powerbi.svg" height="52" alt="Power BI"/> <img src="tech-icons/excel.svg" height="52" alt="Microsoft Excel"/> <img src="tech-icons/tableau.svg" height="52" alt="Tableau"/></td></tr>
+</table>
 
-**🗄️ Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" height="52" alt="MySQL PostgreSQL SQLite"/>
-
-<img src="https://img.shields.io/badge/-34d399?style=flat" width="420" height="3" alt=""/>
-
-**📊 BI & Visualization**
-
-<img src="tech-icons/powerbi.svg" height="52" alt="Power BI"/>
-<img src="tech-icons/excel.svg" height="52" alt="Microsoft Excel"/>
-<img src="tech-icons/tableau.svg" height="52" alt="Tableau"/>
-
-<img src="https://img.shields.io/badge/-facc15?style=flat" width="420" height="3" alt=""/>
-
-**🛠️ Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" height="52" alt="Git GitHub VS Code"/>
-<img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="52" alt="Google Colab"/>
-<img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="52" alt="Kaggle"/>
+<table>
+<tr><th>🛠️ Tools</th></tr>
+<tr><td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode" height="52" alt="Git GitHub VS Code"/> <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="52" alt="Google Colab"/> <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="52" alt="Kaggle"/></td></tr>
+</table>
 
 </div>
 
